@@ -42,7 +42,6 @@ metadata:
   annotations:
     k8s.kuboard.cn/storageType: nfs_client_provisioner
   name: mysql-master-slave-two
-  resourceVersion: '58443691'
 parameters:
   archiveOnDelete: 'false'
 # 驱动名称与- name: PROVISIONER_NAME 值一致
