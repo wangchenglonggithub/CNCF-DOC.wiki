@@ -132,10 +132,10 @@ data:
     default-character-set=utf8mb4
     socket = /var/run/mysqld/mysqld.sock
 
-
     [mysql]
     default-character-set=utf8mb4
     max_allowed_packet = 20M
+
   slave.cnf: |
     [mysqld]
     #  skip-grant-tables
